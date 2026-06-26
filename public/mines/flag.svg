@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Pole -->
+  <rect x="10" y="4" width="2.5" height="24" rx="1" fill="#333"/>
+  <!-- Flag -->
+  <polygon points="12.5,4 26,10 12.5,16" fill="#d32f2f"/>
+  <!-- Base -->
+  <rect x="7" y="27" width="14" height="2.5" rx="1.2" fill="#333"/>
+</svg>
